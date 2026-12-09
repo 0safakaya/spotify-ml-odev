@@ -2,7 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/0safakaya/spotify-ml-odev/blob/main/spotify_ml_odev.ipynb)
 
-**AD-SOYAD:** Safa Kaya – Balıkesir Üniversitesi, Bilgisayar Mühendisliği
+Balıkesir Üniversitesi, Bilgisayar Mühendisliği
+**AD-SOYAD:** Safa Kaya  
 **ÖĞRENCİ NUMARASI:** 202313709073
 
 Bu çalışmada tek bir veri kümesi üzerinde, yalnızca hedef değişken değiştirilerek üç farklı makine öğrenmesi problemi çözülmüştür.
