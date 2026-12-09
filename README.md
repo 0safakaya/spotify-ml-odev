@@ -32,7 +32,7 @@ Bu çalışmada tek bir veri kümesi üzerinde, yalnızca hedef değişken deği
 
 ## Çalıştırma Adımları
 
-### Google Colab ile (önerilen)
+### Google Colab ile çalıştırma
 1. Yukarıdaki **Open in Colab** butonuna tıklayın.
 2. Menüden **Çalışma zamanı → Tümünü çalıştır** (Runtime → Run all) seçin.
 3. Veri GitHub'dan otomatik indirilir; ek bir dosya yüklemeye gerek yoktur.
